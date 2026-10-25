@@ -3,7 +3,8 @@ import { computed, ref } from "vue";
 import type { CampusEvent, Category } from "../types";
 import EventCard from "./EventCard.vue";
 
-const props = defineProps<{ events: CampusEvent[] }>();
+const props 
+= defineProps<{ events: CampusEvent[] }>();
 const emit = defineEmits<{ book: [id: number] }>();
 
 const search = ref("");

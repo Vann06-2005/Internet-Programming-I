@@ -7,5 +7,5 @@ export interface CampusEvent {
   startsAt: string; // ISO date, e.g. "2026-11-02T09:00:00Z"
   location: string;
   capacity: number;
-  booked: number;   // seats already taken
+  booked: number; // seats already taken
 }
